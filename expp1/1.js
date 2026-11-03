@@ -11,7 +11,8 @@ myEmitter.on("greet", (name) => {
 });
 
 myEmitter.on("exit", () => {
-    console.log("Exit event triggered. Goodbye!");
+    console.log("Exit event triggered. Goodbye!");  
+    
 });
 
 // Trigger events
